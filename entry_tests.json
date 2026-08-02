@@ -1,0 +1,156 @@
+{
+  "disclaimer": "Entry test patterns in Pakistan change almost every year. This data was verified via web search in July 2026 for the 2026 test cycle. Always confirm details on the official website before relying on them for exam prep.",
+
+  "MDCAT": {
+    "full_name": "Medical and Dental College Admission Test",
+    "for": "MBBS / BDS admissions (Pre-Medical)",
+    "conducted_by": "Pakistan Medical and Dental Council (PMDC)",
+    "official_website": "pmdc.pk",
+    "total_mcqs": 180,
+    "total_marks": 180,
+    "duration": "3 hours",
+    "negative_marking": false,
+    "format": "Paper-based (OMR sheet)",
+    "subject_breakdown": {
+      "Biology": "81 MCQs (45%)",
+      "Chemistry": "45 MCQs (25%)",
+      "Physics": "36 MCQs (20%)",
+      "English": "9 MCQs (5%)",
+      "Logical Reasoning": "9 MCQs (5%)"
+    },
+    "eligibility": "Minimum 60% marks in FSc Pre-Medical (or equivalent) with Biology and Chemistry mandatory",
+    "note": "180-MCQ pattern is current as of 2026. Older sources online still list an outdated 200-MCQ pattern - ignore those."
+  },
+
+  "ECAT": {
+    "full_name": "Engineering College Admission Test",
+    "for": "BSc Engineering / BS Technology admissions (Punjab government universities)",
+    "conducted_by": "University of Engineering and Technology (UET), Lahore",
+    "official_website": "ecat.uet.edu.pk",
+    "total_mcqs": 100,
+    "duration": "100 minutes (approx.)",
+    "negative_marking": false,
+    "format": "Computer-based / paper-based depending on center",
+    "subject_breakdown": {
+      "Physics": "30 MCQs",
+      "Chemistry": "30 MCQs (or Computer Science as an alternate option)",
+      "Mathematics": "30 MCQs",
+      "English": "10 MCQs"
+    },
+    "eligibility": "Minimum 60% marks in FSc Pre-Engineering (Engineering) or 50% (Computer Science) or equivalent",
+    "note": "Conducted in multiple rounds per year; best score across attempts counts toward merit. Merit formula commonly cited as roughly 50% FSc + 33% ECAT + 17% Matric, but always verify against the current UET prospectus."
+  },
+
+  "NUST_NET": {
+    "full_name": "NUST Entry Test",
+    "for": "Undergraduate admissions at NUST (all campuses/programs)",
+    "conducted_by": "National University of Sciences and Technology (NUST)",
+    "official_website": "ugadmissions.nust.edu.pk",
+    "total_mcqs": 200,
+    "duration": "180 minutes (3 hours)",
+    "negative_marking": false,
+    "format": "Computer-based (Islamabad, Quetta) / Paper-based (Karachi, Gilgit)",
+    "subject_breakdown_by_stream": {
+      "Engineering_and_Computing": {
+        "Mathematics": "50%",
+        "Physics": "30%",
+        "English": "20%"
+      },
+      "Business_and_Social_Sciences": {
+        "Mathematics (Quantitative)": "50%",
+        "English": "50%"
+      },
+      "Architecture": {
+        "Design Aptitude": "50%",
+        "Mathematics": "30%",
+        "English": "20%"
+      }
+    },
+    "eligibility": "Minimum 60% marks in FSc Part-I / HSSC Part-I (or equivalent)",
+    "merit_formula": {
+      "formula": "Aggregate % = (Matric % x 0.10) + (FSc/Intermediate % x 0.15) + (NET % x 0.75)",
+      "explanation": "NET score out of 200 is converted to a percentage first. Matric and FSc marks are also converted to percentages (out of their respective totals). NUST uses your BEST NET score if you attempt more than one series.",
+      "minimum_eligibility": "At least 60% in both Matric and FSc/Intermediate is required just to be eligible to apply - this is separate from the actual competitive merit needed to get in.",
+      "note": "This formula is specific to NUST only - do NOT reuse this or any other test's formula/weightage for a different university/test."
+    },
+    "closing_merit_examples_2024": {
+      "disclaimer": "These are REAL closing merit percentages from NUST's 2024 admission cycle, provided by the user (verified against their own admission year). Closing merit changes every year based on applicant pool - use these only as a rough historical reference, not a guarantee.",
+      "BS Software Engineering (SEECS)": "78.42%",
+      "BS Computer Science (SEECS)": "79.11%",
+      "BS Data Science (SEECS)": "77.08%",
+      "BS Artificial Intelligence (SEECS)": "77.89%",
+      "BE Electrical Engineering (SEECS)": "67.45%",
+      "BE Mechanical Engineering (SMME)": "65.27%",
+      "BE Civil Engineering (NICE)": "60.03%",
+      "BBA (NBS)": "73.71%",
+      "BS Economics (S3H)": "69.03%",
+      "note": "Merit varies significantly by school/campus (e.g. SEECS vs NBC vs regional campuses) and by discipline - always check the official NUST merit list for the current year rather than relying on old numbers."
+    },
+    "note": "Conducted in up to 4 series per year (NET-1 to NET-4); best score across attempts is used for merit. ACT/SAT scores accepted as an alternative route on separate seats for some programs."
+  },
+
+  "FAST_NU_Test": {
+    "full_name": "FAST-NUCES Admission Test",
+    "for": "BS Computer Science, BS Engineering, and Business programs at FAST-NUCES (Islamabad, Lahore, Karachi, Peshawar, Chiniot-Faisalabad, Multan campuses)",
+    "conducted_by": "National University of Computer and Emerging Sciences (FAST-NUCES)",
+    "official_website": "nu.edu.pk",
+    "total_mcqs": "Approximately 120 (varies slightly by program group)",
+    "duration": "Approximately 2 hours",
+    "negative_marking": true,
+    "negative_marking_detail": "Approximately -0.25 marks per wrong answer (4 wrong answers cancel 1 correct answer); exact penalty may vary by section",
+    "format": "Computer-based",
+    "subject_breakdown_by_program": {
+      "CS_and_Engineering": {
+        "Advanced Mathematics": "50%",
+        "Basic Mathematics": "20%",
+        "IQ and Analytical Reasoning": "20%",
+        "English": "10%"
+      },
+      "Business": {
+        "Basic Mathematics": "large portion (no advanced math)",
+        "Analytical Reasoning": "included",
+        "English": "included"
+      }
+    },
+    "eligibility": "Varies by program; SAT-I / NTS NAT scores also accepted as alternatives at some campuses, subject to cutoff",
+    "note": "FAST also accepts NTS NAT or SAT as alternate test options for some programs/campuses - check current admissions page."
+  },
+
+  "FAST_closing_merit_examples_2025_Islamabad": {
+    "disclaimer": "REAL closing merit percentages for FAST-NUCES Islamabad campus, 2025 admission cycle, provided by the user. Columns represent different entry routes: NU = FAST's own NU Test, NAT = NTS NAT test route, SAT = SAT route. A value of 0 means no seats were closed via that route for that program. Merit changes every year - use only as historical reference.",
+    "BS Computer Science": {"NU": "73%", "NAT": "91.35%", "SAT": "85.13%"},
+    "BS Software Engineering": {"NU": "71.88%", "NAT": "91.72%", "SAT": "0 (not used)"},
+    "BS Artificial Intelligence": {"NU": "73%", "NAT": "0 (not used)", "SAT": "85.02%"},
+    "BS Data Science": {"NU": "71.5%", "NAT": "0 (not used)", "SAT": "0 (not used)"},
+    "BS Cyber Security": {"NU": "70.75%", "NAT": "92%", "SAT": "0 (not used)"},
+    "BS Electrical Engineering": {"NU": "67.25%", "NAT": "0 (not used)", "SAT": "0 (not used)"},
+    "BS Computer Engineering": {"NU": "73.5%", "NAT": "88.4%", "SAT": "82%"},
+    "BBA": {"NU": "54%", "NAT": "0 (not used)", "SAT": "0 (not used)"},
+    "BS Accounting and Finance": {"NU": "31%", "NAT": "0 (not used)", "SAT": "0 (not used)"},
+    "BS Business Analytics": {"NU": "61.3%", "NAT": "0 (not used)", "SAT": "83.06%"},
+    "note": "This data is specific to the Islamabad campus only. Other FAST campuses (Lahore, Karachi, Peshawar, Chiniot-Faisalabad, Multan) have their own separate, usually different, closing merits."
+  },
+
+  "COMSATS": {
+    "full_name": "COMSATS University Islamabad",
+    "for": "Undergraduate admissions (BS Computer Science, AI, Software Engineering, Data Science, Cyber Security, Business Data Analytics, and other programs)",
+    "official_website": "cuiatd.edu.pk / comsats.edu.pk",
+    "closing_merit_examples_spring_2025_Islamabad_campus": {
+      "disclaimer": "REAL closing merit percentages from COMSATS Islamabad campus's own official Spring 2025 admission office notice, provided by the user. Merit changes every admission cycle (Spring/Fall) - use only as historical reference.",
+      "BS Computer Science": "88.26%",
+      "BS Artificial Intelligence": "87.69%",
+      "BS Software Engineering (Non-Engineering)": "87.2%",
+      "BS Data Science": "86.52%",
+      "BS Cyber Security": "86.74%"
+    },
+    "note": "COMSATS admission merit is generally based on Matric/FSc percentage combined with an entry test (e.g. NTS NAT) rather than its own dedicated entry test - always verify the current formula on the official admissions page since it can differ by campus (Islamabad, Lahore, Abbottabad, etc.)."
+  },
+
+  "recommended_prep_resources": {
+    "disclaimer": "These are THIRD-PARTY, student-curated study resources (past papers, YouTube lecture playlists, notes) - NOT official test content or guaranteed accurate. Provided by the user from a community resource hub (studybuddy, built by a NUST student). Use for practice/study only, never for authoritative facts about test format/rules - always cross-check official facts against REFERENCE DATA or the official test website.",
+    "source_hub": "https://ubaida-nust.github.io/studybuddy/index.html",
+    "covers": ["NUST (NET)", "FAST", "ECAT", "NTS", "PIEAS", "USAT"],
+    "content_types": "Past papers, subject-wise video lecture playlists (Math, Physics, English, Chemistry, IQ/Analytical), math short-trick videos, and a community WhatsApp group for peer discussion",
+    "note": "When a student asks for study/practice material or past papers for one of these tests, you may mention that community-curated resources like this exist and point them to the hub link above, but do not claim its content is official or verified by the university."
+  }
+}
